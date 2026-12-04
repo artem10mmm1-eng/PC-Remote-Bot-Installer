@@ -8,8 +8,6 @@
 
 A neon-themed Windows installer for your own Telegram PC Remote Bot.
 
-[Features](#features) • [Requirements](#requirements) • [Security](#security)
-
 </div>
 
 ---
@@ -22,6 +20,7 @@ A neon-themed Windows installer for your own Telegram PC Remote Bot.
 - Automatic dependency installation
 - Optional Windows startup
 - Custom application icon
+- Included bot source code and language settings
 
 ## Requirements
 
@@ -32,34 +31,29 @@ A neon-themed Windows installer for your own Telegram PC Remote Bot.
 
 ## Installation
 
-1. Download the latest release.
+1. Download the latest installer from the GitHub Releases page.
 2. Launch `PC-Remote-Bot-Setup.exe`.
-3. Enter your Telegram bot token.
-4. Enter your Telegram Owner ID.
-5. Select your bot script.
+3. Enter your Telegram bot token and Owner ID.
+4. When asked to select the bot source folder, choose the `payload` folder from this repository.
+5. Keep `bot.py` as the entry script.
 6. Complete the installation.
+
+## Building from source
+
+The installer source is in `app/main.py`.
+The PyInstaller configuration is `PC-Remote-Bot-Setup.spec`.
 
 ## Security
 
 - Never share your Telegram bot token.
 - Never upload `.env` files.
+- Keep your Owner ID and credentials private.
 - Use only on computers you own or have permission to manage.
-- Keep your bot token private.
 
 ## Project Status
 
-**Work in Progress**
-
-The installer is under active development. The complete bot payload and multi-file project installation are not yet included.
+Work in Progress. Features and interface may change.
 
 ## License
 
-This project is licensed under the MIT License.
-
----
-
-<div align="center">
-
-Made with 💜 for Windows
-
-</div>
+MIT License.

@@ -1,11 +1,16 @@
 ﻿.venv/
+venv/
 __pycache__/
 *.pyc
 build/
 dist/
 release/
 *.spec
+!PC-Remote-Bot-Setup.spec
 .env
 .env.*
 !.env.example
 *.log
+*.backup
+*_backup.py
+*.damaged
